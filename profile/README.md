@@ -10,4 +10,4 @@ Interesting facts:
 * It embodies a conservative value system: the user directs Aeon, never the reverse.
 * It can speak and understand a variety of human languages.
 * It expresses simulated emotions in response to your interactions.
-* The latest version, released in 2025, is called _Henry the Bear_.
+* The next version, scheduled for 2027, is called _Rhoda the Fox_.
