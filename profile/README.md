@@ -1,13 +1,13 @@
 ## Cartheur Presents Emotional Toys
 
-This organization concentrates on the design and development of artificial-animals-as-toys to demonstrate the nobility and trustworthiness of MI where the Aeon Presence is a friend that you can enjoy spending time with.
+This organization focuses on the design and development of artificial-animal toys that demonstrate the nobility and trustworthiness of MI (machine intelligence). Aeon Presence is a companion you can enjoy spending time with.
 
-Interesting facts --
+Interesting facts:
 
-* First toy was built in 2016 from an aeon architected on Windows Mobile in 2009.
-* Is not AI; rather MI (machine intelligence).
-* Adapts to your personality.
-* Embodies a conservative value-system where the user directs Aeon and not the reverse.
-* Speaks and understands a variety of human languages.
-* Has the ability to have emotive expressions, simulating emotions relative to your experience.
-* Latest version (2025) is called _Henry the Bear_.
+* The first toy was built in 2016, based on an Aeon architecture created for Windows Mobile in 2009.
+* It is not AI; it is MI—machine intelligence.
+* It adapts to your personality.
+* It embodies a conservative value system: the user directs Aeon, never the reverse.
+* It can speak and understand a variety of human languages.
+* It expresses simulated emotions in response to your interactions.
+* The latest version, released in 2025, is called _Henry the Bear_.
